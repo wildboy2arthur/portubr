@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>PortuBR 葡語學習 🇧🇷</title>
+  <meta name="description" content="有趣的巴西葡萄牙語學習遊戲，適合國高中生，每天練習單字和句型">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══ 頂部導航欄 ══ -->
+  <nav id="top-bar">
+    <div class="top-bar-logo">
+      <span class="flag">🦜</span>
+      PortuBR
+    </div>
+    <div class="top-bar-stats">
+      <div class="stat-badge xp" id="xp-badge" title="經驗值">
+        <span class="icon">⚡</span>
+        <span id="xp-display">0</span>
+      </div>
+      <div class="stat-badge diamonds" id="diamonds-badge" title="鑽石">
+        <span class="icon">💎</span>
+        <span id="diamonds-display">0</span>
+      </div>
+      <div class="stat-badge streak" id="streak-badge" title="連續天數">
+        <span class="icon">🔥</span>
+        <span id="streak-display">0</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ 主應用區 ══ -->
+  <div id="app">
+
+    <!-- ═══ 主畫面 ═══ -->
+    <div id="home-screen" class="screen active">
+      <div id="home-screen-inner" style="max-width:640px;margin:0 auto;padding:24px 16px 80px">
+        
+        <!-- 標題 & 吉祥物 -->
+        <div class="home-header">
+          <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:8px">
+            <div>
+              <div class="home-title">🇧🇷 PortuBR</div>
+              <div class="home-subtitle">巴西葡萄牙語 · 一起學習吧！</div>
+            </div>
+            <div id="home-mascot"></div>
+          </div>
+        </div>
+
+        <!-- 連續天數橫幅 -->
+        <div id="home-streak"></div>
+
+        <!-- XP 進度條 -->
+        <div class="xp-progress-section">
+          <div class="xp-header">
+            <span class="xp-label">⚡ 學習進度</span>
+            <span class="xp-value">
+              <span id="xp-current">0</span> XP
+              &nbsp;·&nbsp;
+              <span id="xp-next"></span>
+            </span>
+          </div>
+          <div class="xp-bar-track">
+            <div class="xp-bar-fill" id="xp-bar-fill" style="width:0%"></div>
+          </div>
+        </div>
+
+        <!-- 關卡地圖 -->
+        <div class="level-path" id="level-path"></div>
+
+      </div>
+    </div>
+
+    <!-- ═══ 課程選擇畫面 ═══ -->
+    <div id="lesson-select-screen" class="screen">
+      <div style="max-width:640px;margin:0 auto;padding:24px 16px 80px">
+        <div class="lesson-select-header">
+          <button class="back-btn" onclick="UI.showScreen('home'); UI.renderHome()">←</button>
+          <div class="lesson-select-title" id="lesson-select-level-name"></div>
+        </div>
+        <div id="lesson-select-content"></div>
+      </div>
+    </div>
+
+    <!-- ═══ 閃卡學習畫面 ═══ -->
+    <div id="flashcard-screen" class="screen">
+      <div style="max-width:480px;margin:0 auto;padding:24px 16px 80px;text-align:center">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:24px;justify-content:space-between">
+          <button class="back-btn" onclick="UI.showScreen('lesson-select')">←</button>
+          <div style="font-weight:800;font-size:1rem;color:var(--gray-700)" id="flashcard-lesson-name"></div>
+          <div style="width:44px"></div>
+        </div>
+        <div id="flashcard-content"></div>
+      </div>
+    </div>
+
+    <!-- ═══ 練習畫面 ═══ -->
+    <div id="exercise-screen" class="screen">
+      <div style="max-width:640px;margin:0 auto;padding:16px 16px 80px">
+        
+        <!-- 進度條 & 愛心 -->
+        <div class="exercise-progress-bar">
+          <button class="ex-close-btn" onclick="if(confirm('確定要離開練習嗎？'))UI.showScreen('lesson-select')">✕</button>
+          <div class="ex-progress-track">
+            <div class="ex-progress-fill" id="ex-progress-fill" style="width:0%"></div>
+          </div>
+          <div class="hearts-display" id="hearts">
+            <span class="heart">❤️</span>
+            <span class="heart">❤️</span>
+            <span class="heart">❤️</span>
+          </div>
+        </div>
+
+        <!-- 題目內容 -->
+        <div id="exercise-content"></div>
+
+        <!-- 回饋訊息 -->
+        <div class="feedback-panel" id="feedback-panel"></div>
+
+        <!-- 提交按鈕 -->
+        <button class="submit-btn check" id="submit-btn" disabled>確認</button>
+
+      </div>
+    </div>
+
+    <!-- ═══ 完成畫面 ═══ -->
+    <div id="complete-screen" class="screen">
+      <div style="max-width:480px;margin:0 auto;padding:40px 20px 80px;text-align:center">
+        <div id="complete-content"></div>
+      </div>
+    </div>
+
+    <!-- ═══ 統計畫面 ═══ -->
+    <div id="stats-screen" class="screen">
+      <div style="max-width:480px;margin:0 auto;padding:24px 20px 80px">
+        <div class="stats-header">
+          <div class="stats-title">📊 我的學習記錄</div>
+          <div class="stats-subtitle">追蹤你的葡語學習進度</div>
+        </div>
+        <div id="stats-content"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ══ 底部導航欄 ══ -->
+  <nav id="bottom-nav">
+    <div class="nav-item active" data-nav="home" onclick="UI.showScreen('home'); UI.renderHome()">
+      <span class="nav-icon">🏠</span>
+      <span>學習</span>
+    </div>
+    <div class="nav-item" data-nav="stats" onclick="UI.showScreen('stats'); UI.renderStats()">
+      <span class="nav-icon">📊</span>
+      <span>統計</span>
+    </div>
+    <div class="nav-item" onclick="UI.showToast('敬請期待！🚧', 'blue')">
+      <span class="nav-icon">👥</span>
+      <span>排行榜</span>
+    </div>
+    <div class="nav-item" onclick="UI.showToast('設定功能即將推出！⚙️', 'blue')">
+      <span class="nav-icon">⚙️</span>
+      <span>設定</span>
+    </div>
+  </nav>
+
+  <!-- 腳本載入 -->
+  <script src="data.js"></script>
+  <script src="game.js"></script>
+  <script src="exercises.js"></script>
+  <script src="ui.js"></script>
+  <script>
+    // ── 初始化遊戲 ──
+    document.addEventListener('DOMContentLoaded', () => {
+      // 載入存檔
+      GameState.load();
+      GameState.updateStreak();
+
+      // 渲染主畫面
+      UI.renderHome();
+
+      // 歡迎音效（首次）
+      if (GameState.totalAnswered === 0) {
+        setTimeout(() => {
+          UI.showToast('🇧🇷 歡迎來到 PortuBR！點擊關卡開始學習！', 'green');
+        }, 800);
+      }
+
+      // XP 徽章點擊 - 顯示統計
+      document.getElementById('xp-badge').addEventListener('click', () => {
+        UI.showScreen('stats');
+        UI.renderStats();
+      });
+
+      document.getElementById('diamonds-badge').addEventListener('click', () => {
+        UI.showToast(`你有 💎 ${GameState.diamonds} 顆鑽石！每答對3題就能獲得！`, 'blue');
+      });
+
+      document.getElementById('streak-badge').addEventListener('click', () => {
+        UI.showToast(`🔥 連續 ${GameState.streak} 天學習！每天練習保持連線！`, 'orange');
+      });
+    });
+
+    // 防止頁面返回
+    window.addEventListener('popstate', () => {
+      UI.showScreen('home');
+      UI.renderHome();
+    });
+  </script>
+</body>
+</html>
