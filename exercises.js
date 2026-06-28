@@ -35,7 +35,7 @@ const ExerciseEngine = {
       // 題型 1: 選擇中文對應的葡文圖卡
       exercises.push({
         type: 'word-select',
-        question: `哪個是「${word.zh}」？`,
+        question: `哪個是「${word.zh}」的英文？`,
         target: word,
         choices: this.getWrongChoices(words, word, 3),
         answer: word
@@ -45,8 +45,8 @@ const ExerciseEngine = {
       if (i % 2 === 0) {
         exercises.push({
           type: 'listen-select',
-          question: '聽聽看，選出你聽到的單字！',
-          audio: word.pt,
+          question: '聽聽看，選出你聽到的英文單字！',
+          audio: word.en,
           target: word,
           choices: this.getWrongChoices(words, word, 3),
           answer: word
@@ -54,13 +54,13 @@ const ExerciseEngine = {
       }
 
       // 題型 3: 填字（拼音組合）
-      if (i % 3 === 0 && word.pt.length <= 8) {
+      if (i % 3 === 0 && word.en.length <= 8) {
         exercises.push({
           type: 'tap-word',
-          question: `${word.emoji} 「${word.zh}」 用葡文怎麼說？`,
+          question: `${word.emoji} 「${word.zh}」 用英文怎麼說？`,
           target: word,
-          answer: word.pt,
-          letters: this.generateLetterBanks(word.pt)
+          answer: word.en,
+          letters: this.generateLetterBanks(word.en)
         });
       }
     });
@@ -79,7 +79,7 @@ const ExerciseEngine = {
         type: 'arrange-sentence',
         question: `把句子排列出來：「${sentence.zh}」`,
         target: sentence,
-        answer: sentence.pt,
+        answer: sentence.en,
         wordBanks: Utils.shuffle(sentence.words)
       });
     });
@@ -89,7 +89,7 @@ const ExerciseEngine = {
 
   // 取得錯誤選項
   getWrongChoices(allWords, correct, count) {
-    const others = allWords.filter(w => w.pt !== correct.pt);
+    const others = allWords.filter(w => w.en !== correct.en);
     return [correct, ...Utils.sample(others, Math.min(count, others.length))];
   },
 

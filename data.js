@@ -1,10 +1,10 @@
-// 巴西葡萄牙語學習遊戲 - 資料庫
+// 英文學習遊戲 - 資料庫
 const GAME_DATA = {
   levels: [
     {
       id: 1,
-      name: "Olá! Saudações",
-      nameZH: "你好！問候語",
+      name: "Hello! Greetings",
+      nameZH: "打招呼 · 問候語",
       icon: "👋",
       color: "#58CC02",
       requiredXP: 0,
@@ -14,14 +14,14 @@ const GAME_DATA = {
           name: "基礎問候",
           type: "vocabulary",
           words: [
-            { pt: "olá", zh: "你好", emoji: "👋", example: "Olá! Como vai você?" },
-            { pt: "bom dia", zh: "早安", emoji: "🌅", example: "Bom dia! Tudo bem?" },
-            { pt: "boa tarde", zh: "午安", emoji: "☀️", example: "Boa tarde! Como está?" },
-            { pt: "boa noite", zh: "晚安", emoji: "🌙", example: "Boa noite! Até amanhã." },
-            { pt: "tchau", zh: "再見", emoji: "👏", example: "Tchau! Até logo!" },
-            { pt: "obrigado", zh: "謝謝(男)", emoji: "🙏", example: "Muito obrigado!" },
-            { pt: "obrigada", zh: "謝謝(女)", emoji: "🙏", example: "Muito obrigada!" },
-            { pt: "por favor", zh: "請", emoji: "✨", example: "Por favor, me ajude." }
+            { en: "hello", zh: "你好", emoji: "👋", example: "Hello! How are you?" },
+            { en: "good morning", zh: "早安", emoji: "🌅", example: "Good morning! Have a nice day!" },
+            { en: "good afternoon", zh: "午安", emoji: "☀️", example: "Good afternoon! How is it going?" },
+            { en: "good night", zh: "晚安", emoji: "🌙", example: "Good night! Sweet dreams!" },
+            { en: "goodbye", zh: "再見", emoji: "👏", example: "Goodbye! See you tomorrow!" },
+            { en: "thank you", zh: "謝謝", emoji: "🙏", example: "Thank you so much!" },
+            { en: "please", zh: "請", emoji: "✨", example: "Please help me." },
+            { en: "sorry", zh: "對不起", emoji: "😔", example: "I am sorry for that." }
           ]
         },
         {
@@ -29,21 +29,21 @@ const GAME_DATA = {
           name: "自我介紹",
           type: "vocabulary",
           words: [
-            { pt: "eu", zh: "我", emoji: "🧑", example: "Eu sou estudante." },
-            { pt: "você", zh: "你/您", emoji: "👤", example: "Você fala português?" },
-            { pt: "ele", zh: "他", emoji: "👦", example: "Ele é meu amigo." },
-            { pt: "ela", zh: "她", emoji: "👧", example: "Ela é minha amiga." },
-            { pt: "nós", zh: "我們", emoji: "👫", example: "Nós somos amigos." },
-            { pt: "nome", zh: "名字", emoji: "📛", example: "Meu nome é João." },
-            { pt: "amigo", zh: "朋友(男)", emoji: "🤝", example: "Ele é meu amigo." },
-            { pt: "amiga", zh: "朋友(女)", emoji: "🤝", example: "Ela é minha amiga." }
+            { en: "I", zh: "我", emoji: "🧑", example: "I am a student." },
+            { en: "you", zh: "你/您", emoji: "👤", example: "You speak English well." },
+            { en: "he", zh: "他", emoji: "👦", example: "He is my friend." },
+            { en: "she", zh: "她", emoji: "👧", example: "She is very kind." },
+            { en: "we", zh: "我們", emoji: "👫", example: "We are classmates." },
+            { en: "name", zh: "名字", emoji: "📛", example: "My name is Arthur." },
+            { en: "friend", zh: "朋友", emoji: "🤝", example: "He is my best friend." },
+            { en: "nice to meet you", zh: "很高興認識你", emoji: "😊", example: "Nice to meet you!" }
           ]
         }
       ]
     },
     {
       id: 2,
-      name: "Números e Cores",
+      name: "Numbers & Colors",
       nameZH: "數字與顏色",
       icon: "🔢",
       color: "#FF4B4B",
@@ -51,19 +51,19 @@ const GAME_DATA = {
       lessons: [
         {
           id: "2-1",
-          name: "數字 1-10",
+          name: "數字 1–10",
           type: "vocabulary",
           words: [
-            { pt: "um", zh: "一", emoji: "1️⃣", example: "Eu tenho um irmão." },
-            { pt: "dois", zh: "二", emoji: "2️⃣", example: "Dois gatos dormem." },
-            { pt: "três", zh: "三", emoji: "3️⃣", example: "Três livros na mesa." },
-            { pt: "quatro", zh: "四", emoji: "4️⃣", example: "Quatro amigos chegaram." },
-            { pt: "cinco", zh: "五", emoji: "5️⃣", example: "Cinco maçãs vermelhas." },
-            { pt: "seis", zh: "六", emoji: "6️⃣", example: "Seis flores lindas." },
-            { pt: "sete", zh: "七", emoji: "7️⃣", example: "Sete dias na semana." },
-            { pt: "oito", zh: "八", emoji: "8️⃣", example: "Oito horas de sono." },
-            { pt: "nove", zh: "九", emoji: "9️⃣", example: "Nove estrelas brilham." },
-            { pt: "dez", zh: "十", emoji: "🔟", example: "Dez dedos nas mãos." }
+            { en: "one", zh: "一", emoji: "1️⃣", example: "I have one brother." },
+            { en: "two", zh: "二", emoji: "2️⃣", example: "Two cats are sleeping." },
+            { en: "three", zh: "三", emoji: "3️⃣", example: "Three books on the desk." },
+            { en: "four", zh: "四", emoji: "4️⃣", example: "Four friends arrived." },
+            { en: "five", zh: "五", emoji: "5️⃣", example: "Five red apples." },
+            { en: "six", zh: "六", emoji: "6️⃣", example: "Six beautiful flowers." },
+            { en: "seven", zh: "七", emoji: "7️⃣", example: "Seven days in a week." },
+            { en: "eight", zh: "八", emoji: "8️⃣", example: "Eight hours of sleep." },
+            { en: "nine", zh: "九", emoji: "9️⃣", example: "Nine stars are shining." },
+            { en: "ten", zh: "十", emoji: "🔟", example: "Ten fingers on my hands." }
           ]
         },
         {
@@ -71,21 +71,21 @@ const GAME_DATA = {
           name: "顏色",
           type: "vocabulary",
           words: [
-            { pt: "vermelho", zh: "紅色", emoji: "🔴", example: "O carro é vermelho." },
-            { pt: "azul", zh: "藍色", emoji: "🔵", example: "O céu é azul." },
-            { pt: "verde", zh: "綠色", emoji: "🟢", example: "A grama é verde." },
-            { pt: "amarelo", zh: "黃色", emoji: "🟡", example: "O sol é amarelo." },
-            { pt: "branco", zh: "白色", emoji: "⬜", example: "A neve é branca." },
-            { pt: "preto", zh: "黑色", emoji: "⬛", example: "O gato é preto." },
-            { pt: "roxo", zh: "紫色", emoji: "🟣", example: "A flor é roxa." },
-            { pt: "laranja", zh: "橘色", emoji: "🟠", example: "A laranja é laranja." }
+            { en: "red", zh: "紅色", emoji: "🔴", example: "The car is red." },
+            { en: "blue", zh: "藍色", emoji: "🔵", example: "The sky is blue." },
+            { en: "green", zh: "綠色", emoji: "🟢", example: "The grass is green." },
+            { en: "yellow", zh: "黃色", emoji: "🟡", example: "The sun is yellow." },
+            { en: "white", zh: "白色", emoji: "⬜", example: "The snow is white." },
+            { en: "black", zh: "黑色", emoji: "⬛", example: "The cat is black." },
+            { en: "purple", zh: "紫色", emoji: "🟣", example: "The flower is purple." },
+            { en: "orange", zh: "橘色", emoji: "🟠", example: "The orange is orange." }
           ]
         }
       ]
     },
     {
       id: 3,
-      name: "Família",
+      name: "Family",
       nameZH: "家庭成員",
       icon: "👨‍👩‍👧‍👦",
       color: "#FF9600",
@@ -96,21 +96,21 @@ const GAME_DATA = {
           name: "家人",
           type: "vocabulary",
           words: [
-            { pt: "pai", zh: "爸爸", emoji: "👨", example: "Meu pai é médico." },
-            { pt: "mãe", zh: "媽媽", emoji: "👩", example: "Minha mãe cozinha bem." },
-            { pt: "irmão", zh: "兄弟", emoji: "👦", example: "Meu irmão estuda muito." },
-            { pt: "irmã", zh: "姐妹", emoji: "👧", example: "Minha irmã é bonita." },
-            { pt: "avô", zh: "爺爺/外公", emoji: "👴", example: "Meu avô tem 70 anos." },
-            { pt: "avó", zh: "奶奶/外婆", emoji: "👵", example: "Minha avó faz bolos." },
-            { pt: "filho", zh: "兒子", emoji: "👶", example: "Meu filho é inteligente." },
-            { pt: "filha", zh: "女兒", emoji: "👼", example: "Minha filha adora música." }
+            { en: "father", zh: "爸爸", emoji: "👨", example: "My father is a doctor." },
+            { en: "mother", zh: "媽媽", emoji: "👩", example: "My mother cooks well." },
+            { en: "brother", zh: "兄弟", emoji: "👦", example: "My brother studies hard." },
+            { en: "sister", zh: "姐妹", emoji: "👧", example: "My sister is pretty." },
+            { en: "grandfather", zh: "爺爺/外公", emoji: "👴", example: "My grandfather is 70 years old." },
+            { en: "grandmother", zh: "奶奶/外婆", emoji: "👵", example: "My grandmother bakes cakes." },
+            { en: "son", zh: "兒子", emoji: "👶", example: "My son is clever." },
+            { en: "daughter", zh: "女兒", emoji: "👼", example: "My daughter loves music." }
           ]
         }
       ]
     },
     {
       id: 4,
-      name: "Comida e Bebida",
+      name: "Food & Drinks",
       nameZH: "食物與飲料",
       icon: "🍽️",
       color: "#CE82FF",
@@ -121,14 +121,14 @@ const GAME_DATA = {
           name: "食物",
           type: "vocabulary",
           words: [
-            { pt: "arroz", zh: "米飯", emoji: "🍚", example: "Arroz com feijão é gostoso." },
-            { pt: "feijão", zh: "黑豆", emoji: "🫘", example: "Feijão é muito nutritivo." },
-            { pt: "frango", zh: "雞肉", emoji: "🍗", example: "Frango grelhado com salada." },
-            { pt: "pão", zh: "麵包", emoji: "🍞", example: "Pão quentinho de manhã." },
-            { pt: "fruta", zh: "水果", emoji: "🍎", example: "Coma mais fruta!" },
-            { pt: "maçã", zh: "蘋果", emoji: "🍎", example: "Uma maçã por dia." },
-            { pt: "banana", zh: "香蕉", emoji: "🍌", example: "A banana é amarela." },
-            { pt: "sanduíche", zh: "三明治", emoji: "🥪", example: "Um sanduíche delicioso." }
+            { en: "rice", zh: "米飯", emoji: "🍚", example: "I eat rice every day." },
+            { en: "bread", zh: "麵包", emoji: "🍞", example: "Warm bread in the morning." },
+            { en: "chicken", zh: "雞肉", emoji: "🍗", example: "Grilled chicken with salad." },
+            { en: "fruit", zh: "水果", emoji: "🍎", example: "Eat more fruit!" },
+            { en: "apple", zh: "蘋果", emoji: "🍎", example: "An apple a day." },
+            { en: "banana", zh: "香蕉", emoji: "🍌", example: "The banana is yellow." },
+            { en: "sandwich", zh: "三明治", emoji: "🥪", example: "A delicious sandwich." },
+            { en: "noodles", zh: "麵條", emoji: "🍜", example: "I love noodles." }
           ]
         },
         {
@@ -136,19 +136,19 @@ const GAME_DATA = {
           name: "飲料",
           type: "vocabulary",
           words: [
-            { pt: "água", zh: "水", emoji: "💧", example: "Beba mais água!" },
-            { pt: "suco", zh: "果汁", emoji: "🧃", example: "Suco de laranja é saboroso." },
-            { pt: "café", zh: "咖啡", emoji: "☕", example: "Um café com leite." },
-            { pt: "leite", zh: "牛奶", emoji: "🥛", example: "Leite gelado é refrescante." },
-            { pt: "chá", zh: "茶", emoji: "🍵", example: "Chá verde é saudável." },
-            { pt: "refrigerante", zh: "汽水", emoji: "🥤", example: "Refrigerante gelado." }
+            { en: "water", zh: "水", emoji: "💧", example: "Drink more water!" },
+            { en: "juice", zh: "果汁", emoji: "🧃", example: "Orange juice is tasty." },
+            { en: "coffee", zh: "咖啡", emoji: "☕", example: "A cup of coffee." },
+            { en: "milk", zh: "牛奶", emoji: "🥛", example: "Cold milk is refreshing." },
+            { en: "tea", zh: "茶", emoji: "🍵", example: "Green tea is healthy." },
+            { en: "soda", zh: "汽水", emoji: "🥤", example: "Cold soda on a hot day." }
           ]
         }
       ]
     },
     {
       id: 5,
-      name: "Escola e Objetos",
+      name: "School & Objects",
       nameZH: "學校與物品",
       icon: "🎒",
       color: "#1CB0F6",
@@ -159,14 +159,14 @@ const GAME_DATA = {
           name: "學校用品",
           type: "vocabulary",
           words: [
-            { pt: "livro", zh: "書本", emoji: "📚", example: "O livro é interessante." },
-            { pt: "caderno", zh: "筆記本", emoji: "📓", example: "Meu caderno está cheio." },
-            { pt: "lápis", zh: "鉛筆", emoji: "✏️", example: "Um lápis amarelo." },
-            { pt: "caneta", zh: "原子筆", emoji: "🖊️", example: "A caneta azul escreve bem." },
-            { pt: "borracha", zh: "橡皮擦", emoji: "🩹", example: "Emprestou a borracha?" },
-            { pt: "mochila", zh: "背包", emoji: "🎒", example: "Minha mochila é vermelha." },
-            { pt: "régua", zh: "尺", emoji: "📏", example: "A régua tem 30 cm." },
-            { pt: "tesoura", zh: "剪刀", emoji: "✂️", example: "A tesoura corta papel." }
+            { en: "book", zh: "書本", emoji: "📚", example: "The book is interesting." },
+            { en: "notebook", zh: "筆記本", emoji: "📓", example: "My notebook is full." },
+            { en: "pencil", zh: "鉛筆", emoji: "✏️", example: "A yellow pencil." },
+            { en: "pen", zh: "原子筆", emoji: "🖊️", example: "The blue pen writes well." },
+            { en: "eraser", zh: "橡皮擦", emoji: "🩹", example: "Can I borrow your eraser?" },
+            { en: "backpack", zh: "背包", emoji: "🎒", example: "My backpack is red." },
+            { en: "ruler", zh: "尺", emoji: "📏", example: "The ruler is 30 cm long." },
+            { en: "scissors", zh: "剪刀", emoji: "✂️", example: "The scissors cut paper." }
           ]
         },
         {
@@ -174,22 +174,22 @@ const GAME_DATA = {
           name: "學校場所",
           type: "vocabulary",
           words: [
-            { pt: "escola", zh: "學校", emoji: "🏫", example: "Vou para a escola." },
-            { pt: "sala de aula", zh: "教室", emoji: "🏛️", example: "A sala de aula é grande." },
-            { pt: "biblioteca", zh: "圖書館", emoji: "📖", example: "Estudo na biblioteca." },
-            { pt: "quadra", zh: "操場", emoji: "⛹️", example: "Jogo na quadra." },
-            { pt: "professor", zh: "老師(男)", emoji: "👨‍🏫", example: "O professor explica bem." },
-            { pt: "professora", zh: "老師(女)", emoji: "👩‍🏫", example: "A professora é legal." },
-            { pt: "aluno", zh: "學生(男)", emoji: "👨‍🎓", example: "O aluno estuda muito." },
-            { pt: "aluna", zh: "學生(女)", emoji: "👩‍🎓", example: "A aluna é dedicada." }
+            { en: "school", zh: "學校", emoji: "🏫", example: "I go to school every day." },
+            { en: "classroom", zh: "教室", emoji: "🏛️", example: "The classroom is big." },
+            { en: "library", zh: "圖書館", emoji: "📖", example: "I study in the library." },
+            { en: "playground", zh: "操場", emoji: "⛹️", example: "We play on the playground." },
+            { en: "teacher", zh: "老師", emoji: "👩‍🏫", example: "The teacher explains well." },
+            { en: "student", zh: "學生", emoji: "👨‍🎓", example: "The student studies hard." },
+            { en: "homework", zh: "作業", emoji: "📝", example: "I finish my homework." },
+            { en: "exam", zh: "考試", emoji: "📋", example: "The exam is tomorrow." }
           ]
         }
       ]
     },
     {
       id: 6,
-      name: "Verbos Essenciais",
-      nameZH: "重要動詞",
+      name: "Action Verbs",
+      nameZH: "動作動詞",
       icon: "⚡",
       color: "#FF6B6B",
       requiredXP: 420,
@@ -199,14 +199,14 @@ const GAME_DATA = {
           name: "常用動詞",
           type: "vocabulary",
           words: [
-            { pt: "ser", zh: "是（永久）", emoji: "✨", example: "Eu sou brasileiro." },
-            { pt: "estar", zh: "是（暫時）", emoji: "🔄", example: "Estou cansado hoje." },
-            { pt: "ter", zh: "有", emoji: "💼", example: "Tenho dois irmãos." },
-            { pt: "fazer", zh: "做", emoji: "🔧", example: "Faço minha tarefa." },
-            { pt: "ir", zh: "去", emoji: "🚶", example: "Vou para a escola." },
-            { pt: "vir", zh: "來", emoji: "🏃", example: "Você vem comigo?" },
-            { pt: "falar", zh: "說話", emoji: "💬", example: "Falo português." },
-            { pt: "gostar", zh: "喜歡", emoji: "❤️", example: "Gosto de música." }
+            { en: "be", zh: "是/在", emoji: "✨", example: "I am happy today." },
+            { en: "have", zh: "有", emoji: "💼", example: "I have two brothers." },
+            { en: "do", zh: "做", emoji: "🔧", example: "I do my homework." },
+            { en: "go", zh: "去", emoji: "🚶", example: "I go to school." },
+            { en: "come", zh: "來", emoji: "🏃", example: "Come with me!" },
+            { en: "speak", zh: "說話", emoji: "💬", example: "I speak English." },
+            { en: "like", zh: "喜歡", emoji: "❤️", example: "I like music." },
+            { en: "want", zh: "想要", emoji: "⭐", example: "I want some water." }
           ]
         },
         {
@@ -214,21 +214,21 @@ const GAME_DATA = {
           name: "日常動詞",
           type: "vocabulary",
           words: [
-            { pt: "comer", zh: "吃", emoji: "🍽️", example: "Como arroz todo dia." },
-            { pt: "beber", zh: "喝", emoji: "🥤", example: "Bebo muita água." },
-            { pt: "dormir", zh: "睡覺", emoji: "😴", example: "Durmo oito horas." },
-            { pt: "estudar", zh: "學習", emoji: "📚", example: "Estudo português." },
-            { pt: "trabalhar", zh: "工作", emoji: "💼", example: "Trabalho todo dia." },
-            { pt: "jogar", zh: "玩/踢球", emoji: "⚽", example: "Jogo futebol." },
-            { pt: "ouvir", zh: "聽", emoji: "👂", example: "Ouço música." },
-            { pt: "ver", zh: "看", emoji: "👁️", example: "Vejo televisão." }
+            { en: "eat", zh: "吃", emoji: "🍽️", example: "I eat rice every day." },
+            { en: "drink", zh: "喝", emoji: "🥤", example: "I drink a lot of water." },
+            { en: "sleep", zh: "睡覺", emoji: "😴", example: "I sleep eight hours." },
+            { en: "study", zh: "學習", emoji: "📚", example: "I study English." },
+            { en: "work", zh: "工作", emoji: "💼", example: "I work every day." },
+            { en: "play", zh: "玩/打球", emoji: "⚽", example: "I play soccer." },
+            { en: "listen", zh: "聽", emoji: "👂", example: "I listen to music." },
+            { en: "watch", zh: "看", emoji: "👁️", example: "I watch TV." }
           ]
         }
       ]
     },
     {
       id: 7,
-      name: "Frases do Dia a Dia",
+      name: "Daily Sentences",
       nameZH: "日常句型",
       icon: "💬",
       color: "#89C4E1",
@@ -240,40 +240,40 @@ const GAME_DATA = {
           type: "sentences",
           sentences: [
             {
-              pt: "Como você se chama?",
+              en: "What is your name?",
               zh: "你叫什麼名字？",
-              words: ["Como", "você", "se", "chama"],
-              answer: "Como você se chama?"
+              words: ["What", "is", "your", "name"],
+              answer: "What is your name?"
             },
             {
-              pt: "Quantos anos você tem?",
+              en: "How old are you?",
               zh: "你幾歲？",
-              words: ["Quantos", "anos", "você", "tem"],
-              answer: "Quantos anos você tem?"
+              words: ["How", "old", "are", "you"],
+              answer: "How old are you?"
             },
             {
-              pt: "De onde você é?",
+              en: "Where are you from?",
               zh: "你從哪裡來？",
-              words: ["De", "onde", "você", "é"],
-              answer: "De onde você é?"
+              words: ["Where", "are", "you", "from"],
+              answer: "Where are you from?"
             },
             {
-              pt: "Onde você mora?",
+              en: "Where do you live?",
               zh: "你住在哪裡？",
-              words: ["Onde", "você", "mora"],
-              answer: "Onde você mora?"
+              words: ["Where", "do", "you", "live"],
+              answer: "Where do you live?"
             },
             {
-              pt: "Você fala português?",
-              zh: "你說葡萄牙語嗎？",
-              words: ["Você", "fala", "português"],
-              answer: "Você fala português?"
+              en: "Do you speak English?",
+              zh: "你說英語嗎？",
+              words: ["Do", "you", "speak", "English"],
+              answer: "Do you speak English?"
             },
             {
-              pt: "O que você gosta de fazer?",
+              en: "What do you like to do?",
               zh: "你喜歡做什麼？",
-              words: ["O", "que", "você", "gosta", "de", "fazer"],
-              answer: "O que você gosta de fazer?"
+              words: ["What", "do", "you", "like", "to", "do"],
+              answer: "What do you like to do?"
             }
           ]
         }
@@ -281,7 +281,7 @@ const GAME_DATA = {
     },
     {
       id: 8,
-      name: "Tempo e Data",
+      name: "Time & Date",
       nameZH: "時間與日期",
       icon: "🗓️",
       color: "#FFD700",
@@ -292,13 +292,13 @@ const GAME_DATA = {
           name: "星期",
           type: "vocabulary",
           words: [
-            { pt: "segunda-feira", zh: "星期一", emoji: "1️⃣", example: "Segunda-feira é o começo da semana." },
-            { pt: "terça-feira", zh: "星期二", emoji: "2️⃣", example: "Terça-feira tenho aula." },
-            { pt: "quarta-feira", zh: "星期三", emoji: "3️⃣", example: "Quarta-feira é o meio da semana." },
-            { pt: "quinta-feira", zh: "星期四", emoji: "4️⃣", example: "Quinta-feira faço esporte." },
-            { pt: "sexta-feira", zh: "星期五", emoji: "5️⃣", example: "Sexta-feira é o dia favorito!" },
-            { pt: "sábado", zh: "星期六", emoji: "🎉", example: "Sábado é dia de lazer." },
-            { pt: "domingo", zh: "星期日", emoji: "😴", example: "Domingo descanso em família." }
+            { en: "Monday", zh: "星期一", emoji: "1️⃣", example: "Monday is the start of the week." },
+            { en: "Tuesday", zh: "星期二", emoji: "2️⃣", example: "I have class on Tuesday." },
+            { en: "Wednesday", zh: "星期三", emoji: "3️⃣", example: "Wednesday is the middle of the week." },
+            { en: "Thursday", zh: "星期四", emoji: "4️⃣", example: "I do sports on Thursday." },
+            { en: "Friday", zh: "星期五", emoji: "5️⃣", example: "Friday is my favorite day!" },
+            { en: "Saturday", zh: "星期六", emoji: "🎉", example: "Saturday is a leisure day." },
+            { en: "Sunday", zh: "星期日", emoji: "😴", example: "I rest with family on Sunday." }
           ]
         },
         {
@@ -306,14 +306,14 @@ const GAME_DATA = {
           name: "時間表達",
           type: "vocabulary",
           words: [
-            { pt: "hoje", zh: "今天", emoji: "📅", example: "Hoje é um lindo dia." },
-            { pt: "amanhã", zh: "明天", emoji: "🌅", example: "Amanhã tem prova." },
-            { pt: "ontem", zh: "昨天", emoji: "🔙", example: "Ontem foi divertido." },
-            { pt: "manhã", zh: "早上", emoji: "🌄", example: "De manhã tomo café." },
-            { pt: "tarde", zh: "下午", emoji: "🌞", example: "À tarde vou ao parque." },
-            { pt: "noite", zh: "晚上", emoji: "🌃", example: "À noite estudo." },
-            { pt: "agora", zh: "現在", emoji: "⏰", example: "Agora é hora de estudar." },
-            { pt: "sempre", zh: "總是", emoji: "♾️", example: "Sempre escovo os dentes." }
+            { en: "today", zh: "今天", emoji: "📅", example: "Today is a beautiful day." },
+            { en: "tomorrow", zh: "明天", emoji: "🌅", example: "There is an exam tomorrow." },
+            { en: "yesterday", zh: "昨天", emoji: "🔙", example: "Yesterday was fun." },
+            { en: "morning", zh: "早上", emoji: "🌄", example: "I have coffee in the morning." },
+            { en: "afternoon", zh: "下午", emoji: "🌞", example: "I go to the park in the afternoon." },
+            { en: "evening", zh: "晚上", emoji: "🌃", example: "I study in the evening." },
+            { en: "now", zh: "現在", emoji: "⏰", example: "Now is the time to study." },
+            { en: "always", zh: "總是", emoji: "♾️", example: "I always brush my teeth." }
           ]
         }
       ]
@@ -323,14 +323,14 @@ const GAME_DATA = {
 
 // 每日練習句子
 const DAILY_PHRASES = [
-  { pt: "Tudo bem?", zh: "一切都好嗎？" },
-  { pt: "Tudo ótimo!", zh: "一切都很棒！" },
-  { pt: "Até logo!", zh: "待會見！" },
-  { pt: "Com licença.", zh: "打擾一下。" },
-  { pt: "Desculpe!", zh: "對不起！" },
-  { pt: "Não entendi.", zh: "我沒聽懂。" },
-  { pt: "Pode repetir?", zh: "可以重複嗎？" },
-  { pt: "Eu não sei.", zh: "我不知道。" },
-  { pt: "Que legal!", zh: "太棒了！" },
-  { pt: "Saudades!", zh: "好想念！" }
+  { en: "How are you?", zh: "你好嗎？" },
+  { en: "I am fine!", zh: "我很好！" },
+  { en: "See you later!", zh: "待會見！" },
+  { en: "Excuse me.", zh: "打擾一下。" },
+  { en: "I am sorry!", zh: "對不起！" },
+  { en: "I don't understand.", zh: "我不明白。" },
+  { en: "Can you repeat that?", zh: "可以再說一次嗎？" },
+  { en: "I don't know.", zh: "我不知道。" },
+  { en: "That's great!", zh: "太棒了！" },
+  { en: "I miss you!", zh: "我想你！" }
 ];

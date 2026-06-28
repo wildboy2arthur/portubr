@@ -117,11 +117,11 @@ const UI = {
 
   renderMascot() {
     const phrases = [
-      'Vamos aprender! 📚',
-      'Você consegue! 💪',
-      'Ótimo trabalho! 🌟',
-      'Continue assim! 🎉',
-      'Aprender é legal! 😊'
+      "Let's learn English! 📚",
+      'You can do it! 💪',
+      'Great job! 🌟',
+      'Keep it up! 🎉',
+      'Learning is fun! 😊'
     ];
     const phrase = phrases[Math.floor(Math.random() * phrases.length)];
     const mascotEl = document.getElementById('home-mascot');
@@ -129,7 +129,7 @@ const UI = {
       mascotEl.innerHTML = `
         <div class="mascot">
           <div class="mascot-speech">${phrase}</div>
-          <div class="mascot-body">🦜</div>
+          <div class="mascot-body">🦅</div>
         </div>
       `;
     }
@@ -147,9 +147,9 @@ const UI = {
     const phrase = DAILY_PHRASES[Math.floor(Date.now() / 86400000) % DAILY_PHRASES.length];
 
     el.innerHTML = `
-      <div class="daily-phrase-card" onclick="SoundManager.speak('${phrase.pt}')">
+      <div class="daily-phrase-card" onclick="SoundManager.speak('${phrase.en}')">
         <div class="daily-label">📅 今日片語</div>
-        <div class="daily-pt">${phrase.pt}</div>
+        <div class="daily-pt">${phrase.en}</div>
         <div class="daily-zh">${phrase.zh}</div>
         <div class="daily-tap">🔊 點擊聆聽發音</div>
       </div>
@@ -206,11 +206,11 @@ const UI = {
 
       el.innerHTML = `
         <div class="flashcard-hint">點擊卡片聽發音 🔊</div>
-        <div class="flashcard" onclick="SoundManager.speak('${isPt ? word.pt : word.pt.replace(/'/g, "\\'")}')">
+        <div class="flashcard" onclick="SoundManager.speak('${isPt ? word.en : word.en.replace(/'/g, "\\'")}')">
           <span class="flashcard-emoji">${isPt ? word.emoji : '💬'}</span>
-          <div class="flashcard-pt">${word.pt}</div>
+          <div class="flashcard-pt">${word.en}</div>
           <div class="flashcard-zh">${word.zh}</div>
-          <div class="flashcard-example" style="color: var(--gray-300)">${isPt ? word.example : word.pt}</div>
+          <div class="flashcard-example" style="color: var(--gray-300)">${isPt ? word.example : word.en}</div>
         </div>
         <div class="flashcard-nav">
           <button class="flashcard-btn" onclick="event.stopPropagation(); changeCard(-1)" ${currentIdx === 0 ? 'disabled style="opacity:0.4"' : ''}>←</button>
@@ -220,7 +220,7 @@ const UI = {
       `;
 
       // 自動播放
-      setTimeout(() => SoundManager.speak(word.pt), 300);
+      setTimeout(() => SoundManager.speak(word.en), 300);
     };
 
     window.changeCard = (dir) => {
@@ -310,13 +310,13 @@ const UI = {
       <div class="word-choices">
         ${choices.map((choice, i) => `
           <div class="word-choice-card" 
-               data-pt="${choice.pt}"
-               onclick="UI.selectWordChoice(this, '${exercise.answer.pt}', '${choice.pt}')">
+               data-en="${choice.en}"
+               onclick="UI.selectWordChoice(this, '${exercise.answer.en}', '${choice.en}')">
             <div class="word-choice-num">${i+1}</div>
             <span class="word-choice-emoji">${choice.emoji}</span>
-            <div class="word-choice-pt">${choice.pt}</div>
+            <div class="word-choice-pt">${choice.en}</div>
             <div class="word-choice-zh">${choice.zh}</div>
-            <div class="word-choice-audio" onclick="event.stopPropagation(); SoundManager.speak('${choice.pt}')">
+            <div class="word-choice-audio" onclick="event.stopPropagation(); SoundManager.speak('${choice.en}')">
               🔊 播放
             </div>
           </div>
@@ -331,11 +331,11 @@ const UI = {
     }
   },
 
-  selectWordChoice(el, correctPt, chosenPt) {
+  selectWordChoice(el, correctEn, chosenEn) {
     // 如果已有選擇就忽略
     if (document.querySelector('.selected-correct, .selected-wrong')) return;
 
-    const isCorrect = chosenPt === correctPt;
+    const isCorrect = chosenEn === correctEn;
     el.classList.add(isCorrect ? 'selected-correct' : 'selected-wrong');
 
     if (isCorrect) {
@@ -344,8 +344,8 @@ const UI = {
     } else {
       ExerciseEngine.handleWrong();
       // 顯示正確答案
-      document.querySelector(`[data-pt="${correctPt}"]`)?.classList.add('selected-correct');
-      this.showFeedback(false, '再試試！', `正確答案是：${correctPt}`);
+      document.querySelector(`[data-en="${correctEn}"]`)?.classList.add('selected-correct');
+      this.showFeedback(false, '再試試！', `正確答案是：${correctEn}`);
     }
 
     // 建立粒子效果
@@ -654,7 +654,7 @@ const UI = {
   },
 
   resetProgress() {
-    localStorage.removeItem('ptBRGame');
+    localStorage.removeItem('enGame');
     location.reload();
   },
 

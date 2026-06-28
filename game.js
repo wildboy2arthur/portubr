@@ -2,7 +2,7 @@
 const GameState = {
   // 從 localStorage 載入
   load() {
-    const saved = localStorage.getItem('ptBRGame');
+    const saved = localStorage.getItem('enGame');
     if (saved) {
       const data = JSON.parse(saved);
       Object.assign(this, data);
@@ -22,7 +22,7 @@ const GameState = {
       totalCorrect: this.totalCorrect,
       totalAnswered: this.totalAnswered
     };
-    localStorage.setItem('ptBRGame', JSON.stringify(toSave));
+    localStorage.setItem('enGame', JSON.stringify(toSave));
   },
 
   // 初始值
@@ -87,7 +87,7 @@ const GameState = {
 // 音效管理
 const SoundManager = {
   // 使用 Web Speech API 發音
-  speak(text, lang = 'pt-BR') {
+  speak(text, lang = 'en-US') {
     if ('speechSynthesis' in window) {
       window.speechSynthesis.cancel();
       const utterance = new SpeechSynthesisUtterance(text);
